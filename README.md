@@ -26,7 +26,7 @@ While viewing hidden conversations, use the same swipe or press-and-hold menu an
 
 ## Compatible Versions
 
-Umbra has been tested on iOS 16.2 with Dopamine and ElleKit. Other iOS versions are not currently guaranteed.
+Umbra has been tested on iOS 16.2 and 16.3 with Dopamine and ElleKit. Other iOS versions are not currently guaranteed.
 
 ## Installation
 
