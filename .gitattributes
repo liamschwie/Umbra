@@ -1,5 +1,5 @@
-# Auto-detect text files and normalize line endings.
 * text=auto
 
-# GitHub does not recognize Logos files by default.
+# GitHub has no Logos highlighting; show Logos sources as Objective-C
 *.x linguist-language=Objective-C
+*.xm linguist-language=Objective-C++

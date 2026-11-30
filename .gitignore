@@ -1,13 +1,6 @@
-# Theos build artifacts
+# Theos
 .theos/
 packages/
-obj/
-*.deb
 
 # macOS
 .DS_Store
-
-# Xcode
-*.xcodeproj/
-*.xcworkspace/
-xcuserdata/

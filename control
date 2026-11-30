@@ -1,9 +1,13 @@
-Package: com.liam.umbra
+Package: com.liamschwie.umbra
 Name: Umbra
-Version: 0.1.4
-Architecture: iphoneos-arm64
-Description: Hide conversations in Messages without touching message history.
-Maintainer: liam
-Author: liam
+Version: 0.1.5
+Architecture: iphoneos-arm
+Description: Hides selected conversations in Messages behind a private inbox.
+Maintainer: liamschwie
+Author: liamschwie
 Section: Tweaks
-Depends: firmware (>= 15.0), ellekit
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Conflicts: com.liam.umbra
+Replaces: com.liam.umbra
+Icon: https://raw.githubusercontent.com/liamschwie/Umbra/main/icon.png
+Homepage: https://github.com/liamschwie/Umbra
